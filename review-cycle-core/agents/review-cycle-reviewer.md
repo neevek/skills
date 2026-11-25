@@ -1,8 +1,8 @@
 ---
 name: review-cycle-reviewer
 description: Read-only independent reviewer dispatched by review-fix-cycle and review-plan-cycle. Not for direct use.
-model: sonnet
-effort: medium
+model: claude-sonnet-5-5
+effort: high
 tools: Read, Grep, Glob
 ---
 
