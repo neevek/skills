@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prove and Simplify"
+  short_description: "Simplify designs and verify required behavior"
+  default_prompt: "Use $prove-and-simplify on my current changes. Test alternatives and apply only those that preserve required behavior and make the code easier to maintain."
